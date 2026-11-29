@@ -1,11 +1,12 @@
 {
   "messages": [
     {
-      "impression_id": 19,
-      "text": "Thanks, play-asia.com, for supporting this project.",
-      "text_zh_hant": "感謝 play-asia.com\n支持此項目。",
-      "text_zh_hans": "感谢 play-asia.com\n支持此项目。",
-      "cta_url": "https://www.play-asia.com/en/?ref=dbtransport",
+      "impression_id": 20,
+      "text": "Enjoying the app? A small tip keeps it free and ad-free.",
+      "text_zh_hant": "喜歡這個 App？\n小額打賞，讓它免費無廣告。",
+      "text_zh_hans": "喜欢这个 App？\n小额打赏，让它免费无广告。",
+      "cta_url": null,
+      "deep_link": "dbtransport://settings",
       "display_seconds": 12
     }
   ],
